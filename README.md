@@ -40,8 +40,10 @@
   Otherwise, display **"Date is invalid."**
 ### Step 14: 
   Stop
-# Program:
-# Output:
+# Program:<img width="836" height="803" alt="Screenshot 2026-12-19 013351" src="https://github.com/user-attachments/assets/fc7d1eb7-ace6-4e7f-9cb8-e57a792d77a2" />
+
+# Output:<img width="405" height="67" alt="Screenshot 2026-12-19 013417" src="https://github.com/user-attachments/assets/0a82c8b9-9334-4f16-8f56-e9405af0362e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,8 +90,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the returned maximum and minimum values.
 ### Step 13: 
   Stop
-# Program:
-# Output:
+# Program:<img width="555" height="676" alt="Screenshot 2026-12-19 013540" src="https://github.com/user-attachments/assets/80277532-6601-4b17-aa81-cc696189f9ea" />
+
+# Output:<img width="263" height="82" alt="Screenshot 2026-12-19 013557" src="https://github.com/user-attachments/assets/5f855223-9a77-4425-893d-28e184e14bb8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -136,8 +140,10 @@ Thus, the program was implemented and executed successfully, and the required ou
  Print the returned Celsius value in `main()`.
 ### Step 11: 
  Stop
-# Program:
-# Output:
+# Program:<img width="745" height="697" alt="Screenshot 2026-12-19 013643" src="https://github.com/user-attachments/assets/2f6dd67b-acd8-4b22-8409-0c43e54fcff7" />
+
+# Output:<img width="402" height="105" alt="Screenshot 2026-12-19 013715" src="https://github.com/user-attachments/assets/1257b830-5929-4763-937a-17318b0e1160" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -184,8 +190,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 - Call `spiralPrint(R, C, a)` to print the elements in spiral order.
 ### Step 7: 
   Stop
-# Program:
-# Output:
+# Program:<img width="607" height="737" alt="Screenshot 2026-12-19 013818" src="https://github.com/user-attachments/assets/8f05a373-4547-494a-a095-113a291f0235" />
+<img width="412" height="321" alt="Screenshot 2026-12-19 013825" src="https://github.com/user-attachments/assets/397b6c78-312a-4889-a569-150b5d3c5b94" />
+
+# Output:<img width="430" height="55" alt="Screenshot 2026-12-19 013840" src="https://github.com/user-attachments/assets/3eaf7220-9e3a-435f-90cc-35e40e029a2d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -219,8 +228,10 @@ To build a C program to convert a string as described above, using a user-define
  - Print the modified string.
 ### Step 6: 
  Stop
-# Program:
-# Output:
+# Program:<img width="723" height="792" alt="Screenshot 2026-12-19 013942" src="https://github.com/user-attachments/assets/8df81aaf-3010-409c-b61b-be9e3abffbc9" />
+
+# Output:<img width="292" height="62" alt="Screenshot 2026-12-19 014004" src="https://github.com/user-attachments/assets/7e8e3964-5f50-447e-b47c-24fe1f7e2e54" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
